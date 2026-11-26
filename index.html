@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sukhaverse (수카버스) — Windows Apps &amp; Games</title>
+<meta name="description" content="Sukhaverse (수카버스) is an independent software publisher in Seoul, Korea, building Windows apps and games for the Microsoft Store.">
+<style>
+  /* 색은 토큰으로만 쓰고, 다크 모드는 OS 설정을 따른다 */
+  :root { --bg:#fbfaf7; --fg:#1d1d1f; --muted:#5f6368; --line:#e3e1dc; --card:#ffffff; --accent:#3b5bdb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141416; --fg:#ececee; --muted:#a0a3a8; --line:#2c2c30; --card:#1c1c20; --accent:#8ea2ff; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif; }
+  .wrap { max-width:880px; margin:0 auto; padding:56px 16px 40px; }
+  header h1 { margin:0; font-size:2rem; letter-spacing:-.01em; }
+  header p { margin:.4rem 0 0; color:var(--muted); }
+  h2 { margin:2.6rem 0 .8rem; font-size:1.15rem; }
+  ul.apps { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:10px; }
+  ul.apps a { display:block; padding:12px 14px; background:var(--card); border:1px solid var(--line); border-radius:10px; color:var(--fg); text-decoration:none; }
+  ul.apps a:hover { border-color:var(--accent); }
+  ul.apps small { display:block; color:var(--muted); }
+  table { border-collapse:collapse; width:100%; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  th, td { text-align:left; padding:10px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:last-child th, tr:last-child td { border-bottom:0; }
+  th { width:34%; color:var(--muted); font-weight:500; }
+  a { color:var(--accent); }
+  footer { margin-top:3rem; color:var(--muted); font-size:.875rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Sukhaverse <span style="font-weight:400">(수카버스)</span></h1>
+    <p>An independent software publisher in Seoul, Republic of Korea, building focused Windows apps and games for the Microsoft Store.</p>
+  </header>
+
+  <h2>Our apps on the Microsoft Store</h2>
+  <ul class="apps">
+    <li><a href="https://apps.microsoft.com/detail/9nzr9j58c01t">StitchScope<small>Embroidery viewer &amp; converter</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9p4j4vkl3skx">ArchiDraft<small>DWG viewer &amp; 2D CAD</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9nz7vdpnwsq8">Partsmith<small>AI CAD for 3D printing</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9ndrc9st96wz">PlanTakeoff<small>Drawing-to-estimate takeoff</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9n43jn12j1tn">BatchForge<small>Batch image processor</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9mvllwmc04jg">PackNine<small>ZIP / 7Z / RAR archiver</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9mv861n790zf">Nebula Note<small>Markdown editor</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9mv73700rgwz">NexTerm<small>Terminal multiplexer</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9p99pv9wr40v">StoryLoom<small>Novel story bible</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9nwv6cmwr5dv">PUSH LINE<small>Strategy board game</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9pntbxz1dwtv">오늘의 맞춤법<small>Daily Korean spelling quiz</small></a></li>
+    <li><a href="https://apps.microsoft.com/detail/9n931x0dt5d1">오늘의 사자성어<small>Daily Korean idiom quiz</small></a></li>
+  </ul>
+
+  <h2>Business information</h2>
+  <table>
+    <tr><th>Business name</th><td>Sukhaverse (수카버스)</td></tr>
+    <tr><th>Representative</th><td>KIM BYOUNGHO (김병호)</td></tr>
+    <tr><th>Business registration no.</th><td>591-44-01396</td></tr>
+    <tr><th>Business type</th><td>Application software publishing</td></tr>
+    <tr><th>Address</th><td>2F, 3 Manyang-ro 11-gil, Dongjak-gu, Seoul 06926, Republic of Korea<br><span style="color:var(--muted)">서울특별시 동작구 만양로11길 3, 2층 (노량진동)</span></td></tr>
+    <tr><th>Contact</th><td><a href="mailto:contact@sukhaverse.com">contact@sukhaverse.com</a></td></tr>
+  </table>
+
+  <h2>Privacy</h2>
+  <p>Our apps do not collect personal information unless stated otherwise in an app's own privacy policy. Example: <a href="https://blue-code.github.io/legal/stitchscope/privacy.html">StitchScope privacy policy</a>.</p>
+
+  <footer>© 2026 Sukhaverse (수카버스). All rights reserved.</footer>
+</div>
+</body>
+</html>
