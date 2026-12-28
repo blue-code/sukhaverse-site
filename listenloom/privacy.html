@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ListenLoom 개인정보 처리방침 / Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --ink: #1d1d1f; --soft: #5b5b62; --line: #d9d9de; --paper: #fff; --link: #0b57b7; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ececf0; --soft: #a9a9b2; --line: #3b3b42; --paper: #17171a; --link: #8ab8ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.7 "Segoe UI", system-ui, -apple-system, sans-serif; }
+nav { position: sticky; top: 0; background: var(--paper); border-bottom: 1px solid var(--line); }
+nav ul { display: flex; flex-wrap: wrap; gap: 4px 20px; max-width: 760px; margin: 0 auto; padding: 12px 20px; list-style: none; }
+nav a { display: inline-block; padding: 4px 0; }
+a { color: var(--link); }
+section { max-width: 760px; margin: 0 auto; padding: 16px 20px 64px; scroll-margin-top: 64px; overflow-wrap: break-word; }
+section:lang(ko) { font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; }
+section:lang(ja) { font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }
+h1 { font-size: 1.7rem; line-height: 1.35; margin: 24px 0 12px; }
+h2 { font-size: 1.15rem; margin: 36px 0 8px; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+.wide { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+th, td { padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.other { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); }
+/* 이 기능이 없는 오래된 브라우저에서는 네 언어가 차례로 모두 보인다 */
+@supports selector(:has(*)) {
+  section { display: none; }
+  section:target, body:not(:has(section:target)) #ko { display: block; }
+  body:has(#ko:target) nav a[href="#ko"],
+  body:has(#en:target) nav a[href="#en"],
+  body:has(#ja:target) nav a[href="#ja"],
+  body:has(#de:target) nav a[href="#de"],
+  body:not(:has(section:target)) nav a[href="#ko"] { color: var(--ink); font-weight: 600; text-decoration: none; }
+}
+@media print { nav { display: none; } }
+</style>
+</head>
+<body>
+<nav aria-label="Language"><ul>
+<li><a href="#ko" lang="ko" hreflang="ko">한국어</a></li>
+<li><a href="#en" lang="en" hreflang="en">English</a></li>
+<li><a href="#ja" lang="ja" hreflang="ja">日本語</a></li>
+<li><a href="#de" lang="de" hreflang="de">Deutsch</a></li>
+</ul></nav>
+<main>
+<section id="ko" lang="ko">
+<h1>ListenLoom 개인정보 처리방침</h1>
+<ul>
+<li>제공자: 수카버스 (Sukhaverse)</li>
+<li>시행일: 2026-12-29</li>
+<li>문의: <a href="mailto:sukhaverse@gmail.com">sukhaverse@gmail.com</a></li>
+</ul>
+<h2>1. 요약</h2>
+<p>ListenLoom은 책을 음성으로 바꾸는 일을 모두 사용자의 PC 안에서 합니다. 책의 본문, 만든 음성, 목소리 녹음을 수카버스나 다른 곳으로 보내지 않습니다. 수카버스는 이 앱을 위한 서버와 회원 계정을 두지 않으며, 광고와 사용 통계 수집 기능을 넣지 않았습니다.</p>
+<h2>2. 이 PC에 저장하는 것</h2>
+<div class="wide"><table>
+<thead><tr><th scope="col">내용</th><th scope="col">쓰는 곳</th><th scope="col">지우는 방법</th></tr></thead>
+<tbody>
+<tr><td>만든 오디오북, 책장 목록, 표지, 듣던 위치</td><td>재생과 책장</td><td>책장에서 빼면 목록에서 사라집니다. 만든 파일은 파일 탐색기에서 지웁니다.</td></tr>
+<tr><td>만들던 작업의 정보와 폴더별로 고른 화(원본 파일의 위치, 책의 언어, 설정 포함)</td><td>이어서 하기, 같은 폴더를 다시 열기</td><td>앱을 제거하면 지워집니다.</td></tr>
+<tr><td>다시 쓰려고 보관한 문장별 음성</td><td>같은 문장을 다시 만들지 않기</td><td>만들기 탭의 &quot;지우기&quot;</td></tr>
+<tr><td>등록한 목소리의 이름과 녹음</td><td>내 목소리로 읽기</td><td>내 목소리 목록의 &quot;삭제&quot;. 그 목소리로 만들어 보관한 음성도 함께 지워집니다. 이미 만든 책은 남습니다.</td></tr>
+<tr><td>내려받은 음성 모델</td><td>음성 만들기</td><td>앱을 제거하면 지워집니다.</td></tr>
+<tr><td>완성한 책을 세는 기록. 책마다 알아볼 수 없는 값 하나씩이며 제목과 위치는 적지 않습니다.</td><td>무료 권수 확인</td><td>앱을 제거하면 지워집니다.</td></tr>
+<tr><td>평생 이용권이 있는지 여부</td><td>오프라인에서 이용권 확인</td><td>앱을 제거하면 지워집니다.</td></tr>
+<tr><td>고른 화면 언어</td><td>다음에 켤 때 같은 언어로 보여 주기</td><td>설정에서 바꿀 수 있고, 앱을 제거하면 지워집니다.</td></tr>
+<tr><td>AI 앱 연결 설정과 맡은 작업</td><td>AI 앱에서 쓰기</td><td>설정에서 끄거나 폴더를 뺄 수 있고, 앱을 제거하면 지워집니다.</td></tr>
+</tbody></table></div>
+<p>Microsoft Store에서 설치한 앱은 전용 폴더에 저장하며, 앱을 제거하면 그 폴더가 함께 지워집니다. 사용자가 다른 곳에 저장한 책은 남습니다. 원본 책 파일은 사용자가 덮어쓰기를 고르지 않는 한 바꾸지 않습니다.</p>
+<h2>3. 인터넷에 접속하는 때</h2>
+<p>앱은 다음 경우에만 접속합니다.</p>
+<ol>
+<li><strong>음성 모델 내려받기.</strong> 사용자가 &quot;모델 내려받기&quot;를 누르면 Hugging Face(huggingface.co)에서 모델 파일을 받습니다. 이때 여느 인터넷 접속처럼 IP 주소와 접속 정보가 Hugging Face와 그 전송 업체에 전해집니다. 책과 녹음은 보내지 않습니다. Hugging Face의 처리 방식은 <a href="https://huggingface.co/privacy" rel="noopener">Hugging Face 개인정보 처리방침</a>을 따릅니다.</li>
+<li><strong>Microsoft Store.</strong> Pro 화면을 열거나, 구매·복원을 누르거나, 무료 권수를 넘겨 만들려고 할 때, 그리고 평생 이용권이 있거나 이용권 기록이 손상된 PC에서 앱을 켤 때 Windows의 스토어 기능으로 가격과 이용권을 확인합니다. 결제와 Microsoft 계정은 Microsoft가 처리하며, 앱은 이름, 이메일, 카드 정보를 받지 않습니다. 앱이 받는 것은 가격, 이용권이 있는지, 구매 결과뿐입니다. Microsoft의 처리 방식은 <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft 개인정보처리방침</a>을 따릅니다.</li>
+</ol>
+<p>책의 언어를 알아내는 일도 PC 안에서 하며 접속하지 않습니다.</p>
+<p>수카버스는 Microsoft가 개발자에게 주는 판매·설치·오류 집계를 볼 수 있습니다. 앱이 따로 모아 보내는 것이 아니며, 집계의 범위는 Microsoft와 사용자의 Windows 설정이 정합니다.</p>
+<h2>4. 마이크와 목소리 녹음</h2>
+<ul>
+<li>마이크는 사용자가 &quot;내 목소리&quot;에서 녹음을 시작했을 때만 쓰고, 끝내면 멈춥니다. Windows 설정에서 언제든 마이크 권한을 거둘 수 있습니다.</li>
+<li>녹음은 목소리를 흉내 내어 책을 읽는 데만 쓰고 이 PC에만 저장합니다. 녹음을 확인할 때 여러 사람의 목소리가 섞였는지 보려고 목소리 특징을 잠시 계산하지만 저장하지 않습니다. 사람을 식별하거나 인증하는 데 쓰지 않습니다.</li>
+<li>등록하기 전에 본인의 목소리이거나 목소리 주인의 허락을 받았는지 확인합니다.</li>
+</ul>
+<h2>5. AI 앱에서 쓰기(선택 기능)</h2>
+<p>처음에는 꺼져 있습니다. 사용자가 켜고 자기 AI 앱에 연결하면, 그 AI 앱의 요청에 따라 다음 내용이 AI 앱에 전해집니다: 허락한 폴더 안의 책 제목·저자·언어·챕터와 파일 이름·개수, 저장한 사본의 위치, 책장의 책 제목·저자와 들은 정도, 작업 상태, 남은 무료 권수. 등록한 목소리의 이름은 따로 허락했을 때만 전해집니다. 책의 본문과 목소리 녹음은 보내지 않습니다. AI 앱이 받은 내용을 어떻게 처리하는지는 그 앱을 만든 회사의 방침을 따릅니다.</p>
+<h2>6. 제3자 제공과 판매</h2>
+<p>수카버스는 사용자의 정보를 팔거나 다른 곳에 주지 않습니다. 앱에서 받는 정보가 없습니다.</p>
+<h2>7. 어린이</h2>
+<p>이 앱은 어린이를 대상으로 정보를 모으지 않습니다.</p>
+<h2>8. 사용자의 권리</h2>
+<p>정보가 사용자의 PC에만 있으므로 직접 보고, 고치고, 지울 수 있습니다. 문의로 보낸 이메일은 답변에만 씁니다.</p>
+<h2>9. 바뀔 때</h2>
+<p>방침이 바뀌면 이 문서와 시행일을 고칩니다. 정보를 새로 모으거나 밖으로 보내는 변경이 생기면 앱이나 스토어 설명에서 먼저 알립니다.</p>
+<h2>10. 언어</h2>
+<p>이 방침은 한국어, 영어, 일본어, 독일어로 제공합니다. 번역이 서로 다르면 한국어 판이 우선합니다.</p>
+<p class="other"><a href="terms.html#ko">이용 약관</a></p>
+</section>
+<section id="en" lang="en">
+<h1>ListenLoom Privacy Policy</h1>
+<ul>
+<li>Provider: Sukhaverse (수카버스)</li>
+<li>Effective date: December 29, 2026</li>
+<li>Contact: <a href="mailto:sukhaverse@gmail.com">sukhaverse@gmail.com</a></li>
+</ul>
+<h2>1. Summary</h2>
+<p>ListenLoom turns books into speech entirely on your PC. The text of your books, the audio it creates, and your voice recordings are not sent to Sukhaverse or anyone else. Sukhaverse runs no server and no user accounts for this app, and the app contains no advertising or usage analytics.</p>
+<h2>2. What is stored on your PC</h2>
+<div class="wide"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">How to delete it</th></tr></thead>
+<tbody>
+<tr><td>Audiobooks you created, the library, covers, and listening positions</td><td>Playback and the library</td><td>Remove a book from the library to take it off the list. Delete the audiobook file in File Explorer.</td></tr>
+<tr><td>Details of unfinished work and the files chosen for each folder (including source file locations, the book’s language, and settings)</td><td>Continuing unfinished work, reopening the same folder</td><td>Removed when you uninstall the app.</td></tr>
+<tr><td>Audio kept for each sentence</td><td>Avoids creating the same sentence twice</td><td>“Delete” on the Create tab</td></tr>
+<tr><td>Names and recordings of the voices you add</td><td>Reading in your own voice</td><td>“Delete” in the My Voice list. Audio kept for reuse in that voice is deleted too. Books you already created remain.</td></tr>
+<tr><td>Voice models you downloaded</td><td>Creating speech</td><td>Removed when you uninstall the app.</td></tr>
+<tr><td>A count of finished books: one unreadable value per book, without its title or location</td><td>Checking the free allowance</td><td>Removed when you uninstall the app.</td></tr>
+<tr><td>Whether you own the lifetime license</td><td>Checking the license offline</td><td>Removed when you uninstall the app.</td></tr>
+<tr><td>The display language you chose</td><td>Showing the app in the same language next time</td><td>Change it in Settings. Removed when you uninstall the app.</td></tr>
+<tr><td>AI app connection settings and jobs</td><td>Using the app from AI apps</td><td>Turn it off or remove folders in Settings. Removed when you uninstall the app.</td></tr>
+</tbody></table></div>
+<p>When installed from the Microsoft Store, the app keeps its data in its own folder, which is deleted when you uninstall the app. Books you saved elsewhere remain. The app does not change your source files unless you choose to overwrite them.</p>
+<h2>3. When the app connects to the internet</h2>
+<p>The app connects only in these cases.</p>
+<ol>
+<li><strong>Downloading voice models.</strong> When you choose “Download model,” the app downloads model files from Hugging Face (huggingface.co). As with any internet connection, Hugging Face and its delivery providers receive your IP address and connection details. Books and recordings are not sent. See the <a href="https://huggingface.co/privacy" rel="noopener">Hugging Face Privacy Policy</a>.</li>
+<li><strong>Microsoft Store.</strong> The app uses the Store features of Windows to check the price and your license when you open the Pro screen, choose to buy or restore, or try to go over the free allowance, and at startup on a PC that has the lifetime license or whose license record is damaged. Microsoft handles payment and your Microsoft account. The app does not receive your name, email address, or card details. It receives only the price, whether you own the license, and the result of a purchase. See the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>.</li>
+</ol>
+<p>Detecting the language of a book also happens on your PC, without a connection.</p>
+<p>Sukhaverse can see the sales, installation, and error totals that Microsoft gives to developers. The app does not collect or send these itself. Microsoft and your Windows settings determine what they include.</p>
+<h2>4. Microphone and voice recordings</h2>
+<ul>
+<li>The app uses the microphone only after you start a recording in “My Voice,” and stops when you finish. You can withdraw microphone access in Windows Settings at any time.</li>
+<li>Recordings are used only to read books in that voice and are stored only on your PC. While checking a recording, the app briefly calculates voice features to see whether several people are speaking, but does not store them. They are not used to identify or authenticate anyone.</li>
+<li>Before a voice is added, you must confirm that it is your own or that its owner gave permission.</li>
+</ul>
+<h2>5. Using the app from AI apps (optional)</h2>
+<p>This is off by default. If you turn it on and connect your AI app, the following is passed to that AI app when it asks: titles, authors, languages, chapter and file names, and counts for books in the folders you allowed; the location of saved copies; titles, authors, and listening progress of books in your library; job status; and the number of free books left. Names of voices you added are passed only if you allow it separately. Book text and voice recordings are not passed. How the AI app handles what it receives is up to its provider.</p>
+<h2>6. Sharing and selling</h2>
+<p>Sukhaverse does not sell or share your information. It receives none from the app.</p>
+<h2>7. Children</h2>
+<p>The app does not collect information from children.</p>
+<h2>8. Your rights</h2>
+<p>Your data is only on your own PC, so you can view, change, and delete it yourself. If you email us, we use the message only to reply.</p>
+<h2>9. Changes</h2>
+<p>If this policy changes, this document and its effective date will be updated. If a change would collect new information or send it elsewhere, we will say so first in the app or the Store listing.</p>
+<h2>10. Language</h2>
+<p>This policy is available in Korean, English, Japanese, and German. If the versions differ, the Korean version prevails.</p>
+<p class="other"><a href="terms.html#en">Terms of Use</a></p>
+</section>
+<section id="ja" lang="ja">
+<h1>ListenLoom プライバシーポリシー</h1>
+<ul>
+<li>提供者：Sukhaverse（수카버스）</li>
+<li>施行日：2026年12月29日</li>
+<li>お問い合わせ：<a href="mailto:sukhaverse@gmail.com">sukhaverse@gmail.com</a></li>
+</ul>
+<h2>1. 概要</h2>
+<p>ListenLoomは、本を音声に変える処理をすべてお使いのPCの中で行います。本の本文、作成した音声、声の録音を、Sukhaverseやほかの場所に送ることはありません。Sukhaverseはこのアプリのためのサーバーや会員アカウントを持たず、広告や利用統計を収集する機能も入れていません。</p>
+<h2>2. このPCに保存するもの</h2>
+<div class="wide"><table>
+<thead><tr><th scope="col">内容</th><th scope="col">用途</th><th scope="col">削除の方法</th></tr></thead>
+<tbody>
+<tr><td>作成したオーディオブック、本棚の一覧、表紙、再生位置</td><td>再生と本棚</td><td>本棚から外すと一覧から消えます。作成したファイルはエクスプローラーで削除します。</td></tr>
+<tr><td>途中の作業の情報と、フォルダーごとに選んだファイル（元のファイルの場所、本の言語、設定を含む）</td><td>続きからの作成、同じフォルダーを開き直すとき</td><td>アプリをアンインストールすると削除されます。</td></tr>
+<tr><td>再利用のために残した文ごとの音声</td><td>同じ文を作り直さないため</td><td>「作成」タブの「削除」</td></tr>
+<tr><td>登録した声の名前と録音</td><td>自分の声での読み上げ</td><td>「マイボイス」の一覧の「削除」。その声で作って残した音声も一緒に削除されます。作成済みの本は残ります。</td></tr>
+<tr><td>ダウンロードした音声モデル</td><td>音声の作成</td><td>アプリをアンインストールすると削除されます。</td></tr>
+<tr><td>完成した本を数える記録。本ごとに内容の分からない値を1つだけ持ち、題名や場所は記録しません。</td><td>無料で作れる冊数の確認</td><td>アプリをアンインストールすると削除されます。</td></tr>
+<tr><td>買い切りライセンスの有無</td><td>オフラインでのライセンス確認</td><td>アプリをアンインストールすると削除されます。</td></tr>
+<tr><td>選んだ表示言語</td><td>次に起動したとき同じ言語で表示するため</td><td>「設定」で変更でき、アプリをアンインストールすると削除されます。</td></tr>
+<tr><td>AIアプリとの接続設定と、受け付けた作業</td><td>AIアプリから使う機能</td><td>「設定」でオフにしたりフォルダーを外したりでき、アプリをアンインストールすると削除されます。</td></tr>
+</tbody></table></div>
+<p>Microsoft Storeからインストールしたアプリは専用のフォルダーに保存し、アンインストールするとそのフォルダーも一緒に削除されます。別の場所に保存した本は残ります。元の本のファイルは、上書きを選ばない限り変更しません。</p>
+<h2>3. インターネットに接続するとき</h2>
+<p>アプリが接続するのは、次の場合だけです。</p>
+<ol>
+<li><strong>音声モデルのダウンロード。</strong> 「モデルをダウンロード」を押すと、Hugging Face（huggingface.co）からモデルのファイルを受け取ります。このとき、通常のインターネット接続と同じように、IPアドレスと接続情報がHugging Faceとその配信事業者に伝わります。本や録音は送りません。Hugging Faceでの取り扱いは<a href="https://huggingface.co/privacy" rel="noopener">Hugging Faceのプライバシーポリシー</a>に従います。</li>
+<li><strong>Microsoft Store。</strong> Proの画面を開いたとき、購入や復元を押したとき、無料の冊数を超えて作ろうとしたとき、また、買い切りライセンスがあるPCやライセンスの記録が壊れているPCでアプリを起動したときに、Windowsのストア機能で価格とライセンスを確認します。支払いとMicrosoftアカウントはMicrosoftが取り扱い、アプリは氏名、メールアドレス、カード情報を受け取りません。アプリが受け取るのは、価格、ライセンスの有無、購入の結果だけです。Microsoftでの取り扱いは<a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoftのプライバシーに関する声明</a>に従います。</li>
+</ol>
+<p>本の言語の判定もPCの中で行い、接続はしません。</p>
+<p>Sukhaverseは、Microsoftが開発者に提供する販売・インストール・エラーの集計を見ることができます。アプリが独自に集めて送るものではなく、集計の範囲はMicrosoftとお使いのWindowsの設定によって決まります。</p>
+<h2>4. マイクと声の録音</h2>
+<ul>
+<li>マイクは「マイボイス」で録音を始めたときだけ使い、終えると止まります。マイクの許可は、Windowsの設定でいつでも取り消せます。</li>
+<li>録音は、その声をまねて本を読むためだけに使い、このPCにだけ保存します。録音を確認するとき、複数の人の声が混ざっていないかを調べるために声の特徴を一時的に計算しますが、保存しません。個人の識別や認証には使いません。</li>
+<li>登録の前に、ご自身の声であること、または声の持ち主の許可を得ていることを確認します。</li>
+</ul>
+<h2>5. AIアプリから使う（任意の機能）</h2>
+<p>初めはオフになっています。オンにしてお使いのAIアプリを接続すると、そのAIアプリの求めに応じて次の内容がAIアプリに伝わります：許可したフォルダーにある本の題名・著者・言語・章とファイルの名前・数、保存したコピーの場所、本棚の本の題名・著者と再生の進み具合、作業の状態、無料で作れる残りの冊数。登録した声の名前は、別に許可した場合にだけ伝わります。本の本文と声の録音は送りません。AIアプリが受け取った内容の取り扱いは、そのアプリの提供元の方針に従います。</p>
+<h2>6. 第三者への提供と販売</h2>
+<p>Sukhaverseは、利用者の情報を販売したり、ほかへ提供したりしません。アプリから受け取る情報はありません。</p>
+<h2>7. お子さま</h2>
+<p>このアプリは、子どもを対象に情報を集めることはありません。</p>
+<h2>8. 利用者の権利</h2>
+<p>情報はお使いのPCにだけあるため、ご自身で見て、直して、削除できます。お問い合わせのメールは、返信のためだけに使います。</p>
+<h2>9. 変更</h2>
+<p>方針が変わったときは、この文書と施行日を改めます。新たに情報を集めたり外部に送ったりする変更があるときは、アプリまたはストアの説明で事前にお知らせします。</p>
+<h2>10. 言語</h2>
+<p>この方針は、韓国語、英語、日本語、ドイツ語で提供します。翻訳の内容が異なる場合は、韓国語版が優先します。</p>
+<p class="other"><a href="terms.html#ja">利用規約</a></p>
+</section>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung für ListenLoom</h1>
+<ul>
+<li>Anbieter: Sukhaverse (수카버스)</li>
+<li>Gültig ab: 29. Dezember 2026</li>
+<li>Kontakt: <a href="mailto:sukhaverse@gmail.com">sukhaverse@gmail.com</a></li>
+</ul>
+<h2>1. Zusammenfassung</h2>
+<p>ListenLoom wandelt Bücher vollständig auf deinem PC in Sprache um. Der Text deiner Bücher, der erzeugte Ton und deine Stimmaufnahmen werden weder an Sukhaverse noch an andere gesendet. Sukhaverse betreibt für diese App keine Server und keine Benutzerkonten. Die App enthält keine Werbung und keine Nutzungsstatistik.</p>
+<h2>2. Was auf deinem PC gespeichert wird</h2>
+<div class="wide"><table>
+<thead><tr><th scope="col">Daten</th><th scope="col">Zweck</th><th scope="col">So löschst du sie</th></tr></thead>
+<tbody>
+<tr><td>Erstellte Hörbücher, Bibliothek, Titelbilder und Hörposition</td><td>Wiedergabe und Bibliothek</td><td>Entfernst du ein Buch aus der Bibliothek, verschwindet es aus der Liste. Die Datei löschst du im Explorer.</td></tr>
+<tr><td>Angaben zu unfertigen Büchern und die je Ordner gewählten Dateien (mit Speicherort der Quelldateien, Sprache des Buchs und Einstellungen)</td><td>Unfertiges fortsetzen, denselben Ordner erneut öffnen</td><td>Wird beim Deinstallieren der App gelöscht.</td></tr>
+<tr><td>Aufbewahrter Ton einzelner Sätze</td><td>Derselbe Satz muss nicht erneut erzeugt werden</td><td>„Löschen“ im Tab „Erstellen“</td></tr>
+<tr><td>Namen und Aufnahmen der hinzugefügten Stimmen</td><td>Vorlesen mit deiner Stimme</td><td>„Löschen“ in der Liste „Meine Stimme“. Der mit dieser Stimme aufbewahrte Ton wird mitgelöscht. Bereits erstellte Bücher bleiben.</td></tr>
+<tr><td>Heruntergeladene Stimmmodelle</td><td>Erzeugen der Sprache</td><td>Wird beim Deinstallieren der App gelöscht.</td></tr>
+<tr><td>Zählung der fertigen Bücher: je Buch ein nicht lesbarer Wert, ohne Titel und Speicherort</td><td>Prüfung der kostenlosen Bücher</td><td>Wird beim Deinstallieren der App gelöscht.</td></tr>
+<tr><td>Ob du die Dauerlizenz besitzt</td><td>Prüfung der Lizenz ohne Internet</td><td>Wird beim Deinstallieren der App gelöscht.</td></tr>
+<tr><td>Gewählte Anzeigesprache</td><td>Die App beim nächsten Start in derselben Sprache anzeigen</td><td>In den Einstellungen änderbar. Wird beim Deinstallieren der App gelöscht.</td></tr>
+<tr><td>Einstellungen und Aufträge für KI-Apps</td><td>Verwendung mit KI-Apps</td><td>In den Einstellungen abschalten oder Ordner entfernen. Wird beim Deinstallieren der App gelöscht.</td></tr>
+</tbody></table></div>
+<p>Aus dem Microsoft Store installiert, speichert die App ihre Daten in einem eigenen Ordner, der beim Deinstallieren mitgelöscht wird. Bücher, die du an anderer Stelle gespeichert hast, bleiben. Deine Quelldateien ändert die App nur, wenn du dich für das Überschreiben entscheidest.</p>
+<h2>3. Wann die App eine Internetverbindung herstellt</h2>
+<p>Die App stellt nur in diesen Fällen eine Verbindung her.</p>
+<ol>
+<li><strong>Stimmmodelle herunterladen.</strong> Wenn du „Modell laden“ wählst, lädt die App Modelldateien von Hugging Face (huggingface.co). Wie bei jeder Internetverbindung erhalten Hugging Face und dessen Auslieferungsdienste deine IP-Adresse und Verbindungsdaten. Bücher und Aufnahmen werden nicht gesendet. Es gilt die <a href="https://huggingface.co/privacy" rel="noopener">Datenschutzerklärung von Hugging Face</a>.</li>
+<li><strong>Microsoft Store.</strong> Über die Store-Funktionen von Windows prüft die App Preis und Lizenz, wenn du den Pro-Bereich öffnest, kaufst oder wiederherstellst oder mehr als die kostenlosen Bücher erstellen möchtest, außerdem beim Start auf einem PC mit Dauerlizenz oder mit beschädigtem Lizenzeintrag. Zahlung und Microsoft-Konto verarbeitet Microsoft. Die App erhält weder Namen noch E-Mail-Adresse oder Kartendaten, sondern nur den Preis, ob du die Lizenz besitzt, und das Ergebnis eines Kaufs. Es gilt die <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Datenschutzerklärung von Microsoft</a>.</li>
+</ol>
+<p>Auch die Sprache eines Buchs wird ohne Verbindung auf deinem PC erkannt.</p>
+<p>Sukhaverse kann die zusammengefassten Zahlen zu Verkäufen, Installationen und Fehlern sehen, die Microsoft Entwicklern bereitstellt. Die App sammelt und sendet sie nicht selbst. Was sie umfassen, bestimmen Microsoft und deine Windows-Einstellungen.</p>
+<h2>4. Mikrofon und Stimmaufnahmen</h2>
+<ul>
+<li>Das Mikrofon wird nur verwendet, wenn du unter „Meine Stimme“ eine Aufnahme startest, und endet mit ihr. Den Zugriff kannst du jederzeit in den Windows-Einstellungen entziehen.</li>
+<li>Aufnahmen dienen nur dazu, Bücher mit dieser Stimme vorzulesen, und werden nur auf deinem PC gespeichert. Beim Prüfen einer Aufnahme berechnet die App kurz Stimmmerkmale, um zu erkennen, ob mehrere Personen sprechen, speichert sie aber nicht. Sie dienen nicht dazu, Personen zu identifizieren oder zu authentifizieren.</li>
+<li>Vor dem Hinzufügen bestätigst du, dass es deine eigene Stimme ist oder dass die Person zugestimmt hat.</li>
+</ul>
+<h2>5. Verwendung mit KI-Apps (optional)</h2>
+<p>Diese Funktion ist anfangs ausgeschaltet. Schaltest du sie ein und verbindest deine KI-App, erhält diese auf Anfrage: Titel, Autoren, Sprachen, Kapitel- und Dateinamen sowie Anzahlen der Bücher in den erlaubten Ordnern, den Speicherort gespeicherter Kopien, Titel, Autoren und Hörfortschritt der Bücher in deiner Bibliothek, den Stand der Aufträge und die Zahl der verbleibenden kostenlosen Bücher. Namen hinzugefügter Stimmen werden nur übergeben, wenn du das gesondert erlaubst. Buchtext und Stimmaufnahmen werden nicht übergeben. Wie die KI-App mit den Angaben umgeht, richtet sich nach den Regeln ihres Anbieters.</p>
+<h2>6. Weitergabe und Verkauf</h2>
+<p>Sukhaverse verkauft deine Daten nicht und gibt sie nicht weiter. Von der App erhält Sukhaverse keine Daten.</p>
+<h2>7. Kinder</h2>
+<p>Die App sammelt keine Daten von Kindern.</p>
+<h2>8. Deine Rechte</h2>
+<p>Deine Daten liegen nur auf deinem PC. Du kannst sie selbst ansehen, ändern und löschen. E-Mails an uns verwenden wir nur, um dir zu antworten.</p>
+<h2>9. Änderungen</h2>
+<p>Ändert sich diese Erklärung, werden dieses Dokument und das Datum angepasst. Sollten durch eine Änderung neue Daten erhoben oder gesendet werden, weisen wir vorher in der App oder in der Store-Beschreibung darauf hin.</p>
+<h2>10. Sprache</h2>
+<p>Diese Erklärung gibt es auf Koreanisch, Englisch, Japanisch und Deutsch. Weichen die Fassungen voneinander ab, gilt die koreanische.</p>
+<p class="other"><a href="terms.html#de">Nutzungsbedingungen</a></p>
+</section>
+</main>
+</body>
+</html>
